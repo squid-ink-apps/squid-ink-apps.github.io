@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Squid Ink Apps">
+  <rect width="64" height="64" rx="16" fill="#18202B"/>
+  <path d="M32 13C32 13 18 30.2 18 39.5C18 47.5 24.3 53 32 53C39.7 53 46 47.5 46 39.5C46 30.2 32 13 32 13Z" fill="#FAF8F4"/>
+  <circle cx="32" cy="40" r="3.5" fill="#18202B"/>
+  <path d="M32 13V36.5" stroke="#18202B" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
