@@ -27,8 +27,12 @@
       <div class="container container--narrow">
         <header class="doc-header">
           <h1>Privacy Policy</h1>
-          <p class="doc-meta">Effective date: December 18, 2026 &middot; Squid Ink Apps</p>
+          <p class="doc-meta">Effective date: December 24, 2026 &middot; Squid Ink Apps</p>
         </header>
+
+        <p class="doc-intro">
+          This Privacy Policy explains how Squid Ink Apps handles information across our Android applications&mdash;<strong>Forever Notebook</strong> (<code>com.squidink.forevernotebook</code>) and <strong>xkcd+</strong> (<code>com.squidink.xkcdviewer.release</code>)&mdash;as well as this website.
+        </p>
 
         <ul class="doc-toc" aria-label="On this page">
           <li><a href="#forever-notebook">Forever Notebook</a></li>
@@ -40,27 +44,29 @@
         <section class="doc-section" id="forever-notebook">
           <h2>Forever Notebook</h2>
           <div class="doc-callout">
-            <strong>Short version:</strong> Forever Notebook is completely offline. It has no network permissions, no accounts, no analytics, and never sends your data anywhere.
+            <strong>Short version:</strong> Your notebook stays strictly on your device. Forever Notebook has no user accounts, no cloud sync, no ads, and no analytics. Network access is included solely for optional Google Play Billing purchases.
           </div>
           <ul>
-            <li><strong>No data collection:</strong> Forever Notebook does not collect, transmit, share, or sell any personal data, usage analytics, or diagnostics.</li>
-            <li><strong>Offline by design:</strong> The app requests no internet or network access permissions. All notebooks, drawings, and settings stay strictly on your device in encrypted local storage and are excluded from cloud auto-backup.</li>
-            <li><strong>Optional biometric lock:</strong> If you enable biometric lock, verification is handled entirely by Android&rsquo;s built-in biometric system. The app never reads, stores, or transmits biometric information.</li>
-            <li><strong>User-initiated exports and backups:</strong> Backup files and PDF or PNG exports are created only when you explicitly request them and are saved only to the destination you choose.</li>
+            <li><strong>No accounts or developer servers:</strong> Forever Notebook does not require registration and does not collect, transmit, sell, or share your notes, drawings, images, or personal data with Squid Ink Apps or any third-party analytics or advertising service.</li>
+            <li><strong>Encrypted local storage:</strong> All notebook pages, embedded images, settings, and pre-restore safety snapshots are stored locally in app-private storage encrypted with Android Keystore (AES-256-GCM) and are excluded from Android cloud auto-backup and device-to-device transfer.</li>
+            <li><strong>Optional biometric lock &amp; screen privacy:</strong> If you enable app lock, authentication is handled entirely by Android&rsquo;s system biometric/device credential prompt. Forever Notebook never accesses, stores, or transmits biometric data. When locked or when app lock is enabled, Android&rsquo;s <code>FLAG_SECURE</code> screen protection is applied to prevent screenshots and recents previews.</li>
+            <li><strong>User-initiated imports, exports, printing &amp; backups:</strong> Images added from Android&rsquo;s Photo Picker or your clipboard are normalized (with EXIF metadata stripped) and stored locally in your encrypted notebook without requiring broad storage permissions. Portable <code>.fnbk</code> backups (optionally password-encrypted), PDF, PNG, ZIP, SVG, animated GIF/WebP exports, and print jobs are created only when you initiate them and are saved or shared only to the destinations or apps you choose.</li>
+            <li><strong>Optional in-app purchase (Forever Notebook+):</strong> Forever Notebook offers an optional one-time upgrade processed exclusively through Google Play Billing. Because of this integration, the app includes Google Play Billing and standard network permissions solely to retrieve localized pricing, process or restore purchases, and support Google Play Billing&rsquo;s built-in service operations. Squid Ink Apps never receives your payment details; only an encrypted local entitlement status is cached on-device so unlocked features continue to work offline. Purchases and any operational diagnostics handled by Google Play Billing are governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a> and the <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a>.</li>
+            <li><strong>Data retention &amp; deletion:</strong> Because all notebook content resides solely on your device, you remain in full control. You can delete individual pages within the app, or permanently erase all local notebook data by clearing app storage in Android Settings or uninstalling the app. Any backups or exports you saved outside the app remain where you placed them.</li>
           </ul>
         </section>
 
         <section class="doc-section" id="xkcd-plus">
           <h2>xkcd+</h2>
           <div class="doc-callout">
-            <strong>Short version:</strong> xkcd+ requires no account and stores your favorites and offline comics locally on your device. It connects to the internet to fetch comics and search results, and uses standard anonymized analytics to improve app stability and features.
+            <strong>Short version:</strong> xkcd+ requires no account and stores your favorites and offline comics locally on your device. It connects to the internet to fetch comics and search results, and uses Google Firebase Analytics to understand general app usage and improve stability.
           </div>
           <ul>
-            <li><strong>No accounts:</strong> xkcd+ does not ask you to sign in or provide personal contact information.</li>
-            <li><strong>Network requests:</strong> Internet access is used to fetch comics, metadata, search results, and optional external links (such as xkcd.com, What If?, and Explain xkcd) when you browse or sync.</li>
-            <li><strong>On-device storage:</strong> Your favorites, reading preferences, and any comics downloaded for offline reading are stored locally on your device. You can clear offline comic data at any time in the app&rsquo;s settings.</li>
-            <li><strong>Optional notifications:</strong> If enabled, notification permissions are used solely to alert you when a new xkcd comic is published and to display progress during offline downloads.</li>
-            <li><strong>Analytics:</strong> xkcd+ uses Google Firebase Analytics to collect aggregated, non-personal usage and diagnostic information (such as general feature usage and crash/stability trends) to help improve the app. This information is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a>.</li>
+            <li><strong>No accounts:</strong> xkcd+ does not ask you to sign in or submit personal contact information.</li>
+            <li><strong>Network requests:</strong> Internet access is used to fetch comic images and metadata from <code>xkcd.com</code>, run online comic searches via Google Custom Search, and open optional external links (such as <code>xkcd.com</code>, <code>what-if.xkcd.com</code>, and <code>explainxkcd.com</code>) when you browse or sync.</li>
+            <li><strong>On-device storage:</strong> Your favorites, reading preferences, and any comics downloaded for offline reading are stored locally on your device and excluded from Android cloud auto-backup. You can clear offline comic data at any time in the app&rsquo;s settings, or remove all local data by clearing app storage or uninstalling the app.</li>
+            <li><strong>Optional notifications &amp; background sync:</strong> If enabled, notification permissions and a background data-sync service are used solely to alert you when a new xkcd comic is published and to display progress during offline catalog downloads.</li>
+            <li><strong>Analytics &amp; Google Play services:</strong> xkcd+ uses Google Firebase Analytics to collect aggregated usage and diagnostic information (such as screen views, general feature interactions, and app stability metrics) and uses the standard Android Advertising ID permission (<code>AD_ID</code>) provided for Firebase measurement. xkcd+ also uses Google Play In-App Review for optional rating prompts. You can reset or delete your Android Advertising ID at any time in Android Settings (<em>Settings &rarr; Privacy &rarr; Ads</em> or <em>Settings &rarr; Google &rarr; Ads</em>). Data processed by Google and Firebase is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a>.</li>
           </ul>
         </section>
 
@@ -76,19 +82,29 @@
 
         <section class="doc-section" id="general">
           <h2>General</h2>
+          <h3>No Sale of Personal Data</h3>
+          <p>
+            Squid Ink Apps does not sell your personal information or share it with third-party data brokers or advertising networks.
+          </p>
+
           <h3>Children&rsquo;s Privacy</h3>
           <p>
-            Our apps do not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).
+            Our apps are intended for general audiences and are not directed to children under 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal information through any service linked to our apps, please contact us so we can address it promptly.
+          </p>
+
+          <h3>Your Rights &amp; Choices</h3>
+          <p>
+            Depending on where you live, you may have rights to access, correct, or delete personal information. Because Squid Ink Apps does not operate user accounts or store personal data on our own servers, you can directly manage or delete your on-device app data at any time through in-app controls, Android&rsquo;s app storage settings, or by uninstalling the app. For data processed by Google Play or Firebase, please refer to Google&rsquo;s privacy controls.
           </p>
 
           <h3>Changes to This Policy</h3>
           <p>
-            If an app&rsquo;s data practices change, we will update this page and revise the effective date above.
+            We may update this Privacy Policy from time to time to reflect changes in our apps, legal requirements, or third-party services. When we do, we will post the updated version on this page and revise the effective date at the top.
           </p>
 
           <h3>Contact</h3>
           <p>
-            If you have questions about this privacy policy or any Squid Ink Apps release, please reach out using the developer support contact listed on the corresponding Google Play Store page.
+            If you have questions or requests regarding this Privacy Policy or any Squid Ink Apps release, please contact us at <a href="mailto:squid.mobileapps@gmail.com">squid.mobileapps@gmail.com</a>.
           </p>
         </section>
       </div>

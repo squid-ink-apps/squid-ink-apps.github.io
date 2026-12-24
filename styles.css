@@ -415,6 +415,22 @@ main {
   color: var(--ink-muted);
 }
 
+.doc-intro {
+  margin: 0 0 24px;
+  font-size: 0.98rem;
+  color: var(--ink-secondary);
+}
+
+.doc-article code {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 0.85em;
+  color: var(--ink);
+}
+
 .doc-toc {
   display: flex;
   flex-wrap: wrap;
